@@ -1,0 +1,10 @@
+async function start(){
+ const data=await fetch("lessons.json").then(r=>{if(!r.ok)throw Error("Could not load lessons.json");return r.json()});
+ const search=document.querySelector("#search"),cat=document.querySelector("#category"),sub=document.querySelector("#subcategory"),grid=document.querySelector("#lessons"),count=document.querySelector("#count"),empty=document.querySelector("#empty");
+ const categories=[...(data.categories||[])].sort((a,b)=>a.localeCompare(b));
+ categories.forEach(c=>cat.add(new Option(c,c)));
+ function updateSubs(){const keep=sub.value;sub.innerHTML='<option value="">All subcategories</option>';const vals=[...new Set(data.lessons.filter(x=>!cat.value||x.category===cat.value).map(x=>x.subcategory).filter(Boolean))].sort();vals.forEach(v=>sub.add(new Option(v,v)));if(vals.includes(keep))sub.value=keep;}
+ function render(){const q=search.value.trim().toLowerCase();const rows=data.lessons.filter(x=>x.published!==false&&(!cat.value||x.category===cat.value)&&(!sub.value||x.subcategory===sub.value)&&(!q||[x.title,x.description,x.category,x.subcategory].join(" ").toLowerCase().includes(q)));grid.replaceChildren();rows.forEach(x=>{const card=document.createElement("article");card.className="lesson-card";const tag=document.createElement("div");tag.className="tag";tag.textContent=[x.category,x.subcategory].filter(Boolean).join(" / ")||"Lesson";const h=document.createElement("h3");h.textContent=x.title;const p=document.createElement("p");p.textContent=x.description||"Download the lesson document.";const a=document.createElement("a");a.className="download";a.href=x.file;a.download=x.filename||"";a.textContent="Download lesson →";card.append(tag,h,p,a);grid.append(card)});count.textContent=`${rows.length} ${rows.length===1?"lesson":"lessons"}`;empty.hidden=rows.length!==0;}
+ cat.addEventListener("change",()=>{updateSubs();render()});sub.addEventListener("change",render);search.addEventListener("input",render);updateSubs();render();
+}
+start().catch(e=>{document.querySelector("#lessons").textContent="The lesson catalog could not be loaded. Make sure lessons.json is in the same folder.";console.error(e)});
