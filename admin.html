@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BrainSTEM Manual — Catalog Editor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">BrainSTEM <span>Manual</span></a>
+    <a class="header-note" href="index.html">View public library ↗</a>
+  </header>
+
+  <main class="admin-wrap">
+    <div class="admin-top">
+      <div>
+        <p class="eyebrow">CATALOG MANAGEMENT</p>
+        <h1>Manage &amp; categorize lessons</h1>
+      </div>
+      <div class="admin-actions">
+        <button class="btn secondary" type="button" id="import">Import JSON</button>
+        <input id="importfile" type="file" accept="application/json" hidden>
+        <button class="btn" type="button" id="export">Export lessons.json</button>
+      </div>
+    </div>
+
+    <!-- Optional Direct GitHub Sync -->
+    <details class="github-box">
+      <summary>GitHub Direct Sync &amp; Commit (optional — skip manual file uploads)</summary>
+      <div class="github-grid">
+        <label>Repo (owner/repo)
+          <input id="gh-repo" value="mhe2005/brainstem-manual">
+        </label>
+        <label>Branch
+          <input id="gh-branch" value="main">
+        </label>
+        <label>Personal Access Token (repo contents write)
+          <input id="gh-token" type="password" placeholder="ghp_... or github_pat_...">
+        </label>
+      </div>
+      <div class="admin-actions" style="margin-top:10px">
+        <button class="btn secondary" type="button" id="gh-pull">Load latest from GitHub</button>
+        <button class="btn" type="button" id="gh-push">Commit lessons.json to GitHub</button>
+        <span id="gh-status" class="small" style="align-self:center"></span>
+      </div>
+    </details>
+
+    <!-- Add Lesson Section -->
+    <h2>Add lessons</h2>
+    <form id="form" class="admin-form">
+      <div id="dropzone" class="dropzone" tabindex="0">
+        <strong>Drop <code>.docx</code> lesson files here</strong> or <label class="link-label">browse files<input id="docfiles" type="file" accept=".doc,.docx,.pdf" multiple hidden></label>
+        <div class="small">1 file auto-fills title &amp; filename below · Multiple files batch-add straight into your selected category</div>
+      </div>
+
+      <div class="form-row-2">
+        <label>Lesson title
+          <input id="title" required placeholder="e.g. Introduction to Memory">
+        </label>
+        <label>Document filename in <code>documents/</code>
+          <input id="filename" required placeholder="46-Introduction-to-Memory.docx">
+        </label>
+      </div>
+
+      <div class="form-row-2">
+        <label>Category
+          <input id="category" list="categories" required placeholder="Choose or type a new category">
+          <datalist id="categories"></datalist>
+        </label>
+        <label>Subcategory (optional)
+          <input id="subcategory" list="subcategories" placeholder="e.g. Sensory Systems">
+          <datalist id="subcategories"></datalist>
+        </label>
+      </div>
+
+      <label>Description (optional)
+        <textarea id="description" placeholder="A short description of the lesson"></textarea>
+      </label>
+
+      <div class="admin-actions">
+        <button class="btn" type="submit">+ Add lesson</button>
+        <button class="btn secondary" type="button" id="reset-draft" title="Reload from lessons.json">Reset unsaved draft</button>
+        <span id="save-indicator" class="small" style="align-self:center"></span>
+      </div>
+    </form>
+
+    <!-- Category Manager -->
+    <div class="section-bar">
+      <h2>Categories</h2>
+      <div class="admin-actions">
+        <input id="new-cat-input" class="compact-input" placeholder="New category name…">
+        <button class="btn secondary" type="button" id="add-cat-btn">+ Add category</button>
+        <button class="btn secondary" type="button" id="auto-cat-btn" title="Suggest categories based on lesson titles">Auto-categorize uncategorized</button>
+      </div>
+    </div>
+    <div id="category-pills" class="pill-bar"></div>
+
+    <!-- Bulk Categorization & Search -->
+    <div class="section-bar" style="margin-top:28px">
+      <h2>Lessons (<span id="visible-count">0</span>)</h2>
+      <input id="filter-search" class="compact-input" type="search" placeholder="Filter lessons by title or category…">
+    </div>
+
+    <div id="bulk-bar" class="bulk-bar" hidden>
+      <span><strong id="selected-count">0</strong> selected</span>
+      <select id="bulk-category" aria-label="Bulk assign category"></select>
+      <input id="bulk-subcategory" class="compact-input" placeholder="Subcategory (leave blank to keep)">
+      <button class="btn" type="button" id="bulk-apply">Apply to selected</button>
+      <button class="btn secondary" type="button" id="bulk-clear">Clear</button>
+    </div>
+
+    <div class="select-all-row">
+      <label class="checkbox-label"><input type="checkbox" id="select-all"> Select all visible</label>
+      <span class="small">Tip: Edit categories &amp; subcategories inline below — changes update automatically.</span>
+    </div>
+
+    <div id="list" class="admin-list"></div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
