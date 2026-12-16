@@ -14,7 +14,7 @@
       "description": "",
       "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/01-Reaction-Time-and-Brain-Processing.docx",
+      "file": "documents/Reaction Time and Brain Processing.docx",
       "filename": "Reaction Time and Brain Processing.docx",
       "published": true
     },
@@ -24,7 +24,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/02-Proprioception-and-Balance.docx",
+      "file": "documents/Proprioception and Balance.docx",
       "filename": "Proprioception and Balance.docx",
       "published": true
     },
@@ -34,7 +34,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/03-Game-Theory-II.docx",
+      "file": "documents/Game Theory II.docx",
       "filename": "Game Theory II.docx",
       "published": true
     },
@@ -44,7 +44,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/04-Recognizing-Word-Patterns.docx",
+      "file": "documents/Recognizing Word Patterns.docx",
       "filename": "Recognizing Word Patterns.docx",
       "published": true
     },
@@ -54,7 +54,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/05-Brain-Heroines.docx",
+      "file": "documents/Brain Heroines.docx",
       "filename": "Brain Heroines.docx",
       "published": true
     },
@@ -64,7 +64,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/06-Pain.docx",
+      "file": "documents/Pain.docx",
       "filename": "Pain.docx",
       "published": true
     },
@@ -74,7 +74,7 @@
       "description": "",
       "category": "Dissections & Anatomy",
       "subcategory": "",
-      "file": "documents/07-Squid-Dissection.docx",
+      "file": "documents/Squid Dissection.docx",
       "filename": "Squid Dissection.docx",
       "published": true
     },
@@ -84,7 +84,7 @@
       "description": "",
       "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/08-Motor-Experience.docx",
+      "file": "documents/Motor Experience.docx",
       "filename": "Motor Experience.docx",
       "published": true
     },
@@ -94,7 +94,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/09-Memory-I.docx",
+      "file": "documents/Memory I.docx",
       "filename": "Memory I.docx",
       "published": true
     },
@@ -104,7 +104,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/10-Somatosensation.docx",
+      "file": "documents/Somatosensation.docx",
       "filename": "Somatosensation.docx",
       "published": true
     },
@@ -114,18 +114,8 @@
       "description": "",
       "category": "Dissections & Anatomy",
       "subcategory": "",
-      "file": "documents/11-Sheep-Brain-Dissection.docx",
+      "file": "documents/Sheep Brain Dissection.docx",
       "filename": "Sheep Brain Dissection.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-12",
-      "title": "Neurological Diseases (incomplete)",
-      "description": "",
-      "category": "Cellular & Genetics",
-      "subcategory": "",
-      "file": "documents/12-Neurological-Diseases-incomplete-.docx",
-      "filename": "Neurological Diseases (incomplete).docx",
       "published": true
     },
     {
@@ -134,7 +124,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/13-The-Magic-of-Two-Eyes-.docx",
+      "file": "documents/The Magic of Two Eyes!.docx",
       "filename": "The Magic of Two Eyes!.docx",
       "published": true
     },
@@ -144,7 +134,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/14-Stress-and-Health.docx",
+      "file": "documents/Stress and Health.docx",
       "filename": "Stress and Health.docx",
       "published": true
     },
@@ -154,7 +144,7 @@
       "description": "",
       "category": "Cellular & Genetics",
       "subcategory": "",
-      "file": "documents/15-Semi-Permeable-Membranes-II.docx",
+      "file": "documents/Semi-Permeable Membranes II.docx",
       "filename": "Semi-Permeable Membranes II.docx",
       "published": true
     },
@@ -164,7 +154,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/16-Reward-Circuit-Dopamine-.docx",
+      "file": "documents/Reward Circuit (Dopamine).docx",
       "filename": "Reward Circuit (Dopamine).docx",
       "published": true
     },
@@ -174,7 +164,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/17-Emotions-The-Brain.docx",
+      "file": "documents/Emotions & The Brain.docx",
       "filename": "Emotions & The Brain.docx",
       "published": true
     },
@@ -184,7 +174,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/18-Stress-The-Brain.docx",
+      "file": "documents/Stress & The Brain.docx",
       "filename": "Stress & The Brain.docx",
       "published": true
     },
@@ -194,7 +184,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/19-The-Neuroscience-of-Sleep.docx",
+      "file": "documents/The Neuroscience of Sleep.docx",
       "filename": "The Neuroscience of Sleep.docx",
       "published": true
     },
@@ -204,7 +194,7 @@
       "description": "",
       "category": "Cellular & Genetics",
       "subcategory": "",
-      "file": "documents/20-Genetics-I.docx",
+      "file": "documents/Genetics I.docx",
       "filename": "Genetics I.docx",
       "published": true
     },
@@ -214,7 +204,7 @@
       "description": "",
       "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/21-Programming-I.docx",
+      "file": "documents/Programming I.docx",
       "filename": "Programming I.docx",
       "published": true
     },
@@ -224,7 +214,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/22-Visual-Illusions-2.docx",
+      "file": "documents/Visual Illusions 2.docx",
       "filename": "Visual Illusions 2.docx",
       "published": true
     },
@@ -234,7 +224,7 @@
       "description": "",
       "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/23-Programming-II.docx",
+      "file": "documents/Programming II.docx",
       "filename": "Programming II.docx",
       "published": true
     },
@@ -244,7 +234,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/24-Memory-2.docx",
+      "file": "documents/Memory 2.docx",
       "filename": "Memory 2.docx",
       "published": true
     },
@@ -254,7 +244,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/25-Multitask-Mayhem.docx",
+      "file": "documents/Multitask Mayhem.docx",
       "filename": "Multitask Mayhem.docx",
       "published": true
     },
@@ -264,7 +254,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/26-Hearing-and-Music.docx",
+      "file": "documents/Hearing and Music.docx",
       "filename": "Hearing and Music.docx",
       "published": true
     },
@@ -274,28 +264,8 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/27-Taste-Sensation.docx",
+      "file": "documents/Taste Sensation.docx",
       "filename": "Taste Sensation.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-28",
-      "title": "Harry Potter and the Scientific Method (Incomplete)",
-      "description": "",
-      "category": "Uncategorized",
-      "subcategory": "",
-      "file": "documents/28-Harry-Potter-and-the-Scientific-Method-Incomplete-.docx",
-      "filename": "Harry Potter and the Scientific Method (Incomplete).docx",
-      "published": true
-    },
-    {
-      "id": "lesson-29",
-      "title": "Reflexes & Reaction Time(1)",
-      "description": "",
-      "category": "Computing & Engineering",
-      "subcategory": "",
-      "file": "documents/29-Reflexes-Reaction-Time-1-.docx",
-      "filename": "Reflexes & Reaction Time(1).docx",
       "published": true
     },
     {
@@ -304,7 +274,7 @@
       "description": "",
       "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/30-Reflexes-Reaction-Time.docx",
+      "file": "documents/Reflexes & Reaction Time.docx",
       "filename": "Reflexes & Reaction Time.docx",
       "published": true
     },
@@ -314,7 +284,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/31-Cow-Eye-Dissection.docx",
+      "file": "documents/Cow Eye Dissection.docx",
       "filename": "Cow Eye Dissection.docx",
       "published": true
     },
@@ -324,7 +294,7 @@
       "description": "",
       "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/32-Backyard-Brains-Input-.docx",
+      "file": "documents/Backyard Brains (Input).docx",
       "filename": "Backyard Brains (Input).docx",
       "published": true
     },
@@ -334,7 +304,7 @@
       "description": "",
       "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/33-Circuits-II.docx",
+      "file": "documents/Circuits II.docx",
       "filename": "Circuits II.docx",
       "published": true
     },
@@ -344,7 +314,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/34-Attention.docx",
+      "file": "documents/Attention.docx",
       "filename": "Attention.docx",
       "published": true
     },
@@ -354,7 +324,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/35-Game-Theory-1.docx",
+      "file": "documents/Game Theory 1.docx",
       "filename": "Game Theory 1.docx",
       "published": true
     },
@@ -364,7 +334,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/36-The-Neuroscience-of-Music.docx",
+      "file": "documents/The Neuroscience of Music.docx",
       "filename": "The Neuroscience of Music.docx",
       "published": true
     },
@@ -374,7 +344,7 @@
       "description": "",
       "category": "Cellular & Genetics",
       "subcategory": "",
-      "file": "documents/37-Semi-Permeable-Membranes-I.docx",
+      "file": "documents/Semi-Permeable Membranes I.docx",
       "filename": "Semi-Permeable Membranes I.docx",
       "published": true
     },
@@ -384,7 +354,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/38-Smell.docx",
+      "file": "documents/Smell.docx",
       "filename": "Smell.docx",
       "published": true
     },
@@ -394,7 +364,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/39-Linguistics.docx",
+      "file": "documents/Linguistics.docx",
       "filename": "Linguistics.docx",
       "published": true
     },
@@ -404,7 +374,7 @@
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/40-Philosophy-of-Mind.docx",
+      "file": "documents/Philosophy of Mind.docx",
       "filename": "Philosophy of Mind.docx",
       "published": true
     },
@@ -414,7 +384,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/41-Visual-Illusions.docx",
+      "file": "documents/Visual Illusions.docx",
       "filename": "Visual Illusions.docx",
       "published": true
     },
@@ -424,7 +394,7 @@
       "description": "",
       "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/42-Backyard-Brains-Output-.docx",
+      "file": "documents/Backyard Brains (Output).docx",
       "filename": "Backyard Brains (Output).docx",
       "published": true
     },
@@ -434,7 +404,7 @@
       "description": "",
       "category": "Cellular & Genetics",
       "subcategory": "",
-      "file": "documents/43-Genetics-II.docx",
+      "file": "documents/Genetics II.docx",
       "filename": "Genetics II.docx",
       "published": true
     },
@@ -444,7 +414,7 @@
       "description": "",
       "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/44-Circuits-I.docx",
+      "file": "documents/Circuits I.docx",
       "filename": "Circuits I.docx",
       "published": true
     },
@@ -454,7 +424,7 @@
       "description": "",
       "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/45-Visual-Perception-Disorders.docx",
+      "file": "documents/Visual Perception Disorders.docx",
       "filename": "Visual Perception Disorders.docx",
       "published": true
     }
