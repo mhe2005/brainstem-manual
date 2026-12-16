@@ -10,46 +10,36 @@
   "lessons": [
     {
       "id": "lesson-01",
-      "title": "Reaction Time and Brain Processing",
+      "title": "Attention",
       "description": "",
-      "category": "Computing & Engineering",
+      "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/Reaction Time and Brain Processing.docx",
-      "filename": "Reaction Time and Brain Processing.docx",
+      "file": "documents/Attention.docx",
+      "filename": "Attention.docx",
       "published": true
     },
     {
       "id": "lesson-02",
-      "title": "Proprioception and Balance",
+      "title": "Backyard Brains (Input)",
       "description": "",
-      "category": "Sensory Systems",
+      "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/Proprioception and Balance.docx",
-      "filename": "Proprioception and Balance.docx",
+      "file": "documents/Backyard Brains (Input).docx",
+      "filename": "Backyard Brains (Input).docx",
       "published": true
     },
     {
       "id": "lesson-03",
-      "title": "Game Theory II",
+      "title": "Backyard Brains (Output)",
       "description": "",
-      "category": "Cognitive & Behavior",
+      "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/Game Theory II.docx",
-      "filename": "Game Theory II.docx",
+      "file": "documents/Backyard Brains (Output).docx",
+      "filename": "Backyard Brains (Output).docx",
       "published": true
     },
     {
       "id": "lesson-04",
-      "title": "Recognizing Word Patterns",
-      "description": "",
-      "category": "Cognitive & Behavior",
-      "subcategory": "",
-      "file": "documents/Recognizing Word Patterns.docx",
-      "filename": "Recognizing Word Patterns.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-05",
       "title": "Brain Heroines",
       "description": "",
       "category": "Cognitive & Behavior",
@@ -59,107 +49,37 @@
       "published": true
     },
     {
-      "id": "lesson-06",
-      "title": "Pain",
+      "id": "lesson-05",
+      "title": "Circuits I",
       "description": "",
-      "category": "Sensory Systems",
+      "category": "Computing & Engineering",
       "subcategory": "",
-      "file": "documents/Pain.docx",
-      "filename": "Pain.docx",
+      "file": "documents/Circuits I.docx",
+      "filename": "Circuits I.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-06",
+      "title": "Circuits II",
+      "description": "",
+      "category": "Computing & Engineering",
+      "subcategory": "",
+      "file": "documents/Circuits II.docx",
+      "filename": "Circuits II.docx",
       "published": true
     },
     {
       "id": "lesson-07",
-      "title": "Squid Dissection",
+      "title": "Cow Eye Dissection",
       "description": "",
       "category": "Dissections & Anatomy",
       "subcategory": "",
-      "file": "documents/Squid Dissection.docx",
-      "filename": "Squid Dissection.docx",
+      "file": "documents/Cow Eye Dissection.docx",
+      "filename": "Cow Eye Dissection.docx",
       "published": true
     },
     {
       "id": "lesson-08",
-      "title": "Motor Experience",
-      "description": "",
-      "category": "Computing & Engineering",
-      "subcategory": "",
-      "file": "documents/Motor Experience.docx",
-      "filename": "Motor Experience.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-09",
-      "title": "Memory I",
-      "description": "",
-      "category": "Cognitive & Behavior",
-      "subcategory": "",
-      "file": "documents/Memory I.docx",
-      "filename": "Memory I.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-10",
-      "title": "Somatosensation",
-      "description": "",
-      "category": "Sensory Systems",
-      "subcategory": "",
-      "file": "documents/Somatosensation.docx",
-      "filename": "Somatosensation.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-11",
-      "title": "Sheep Brain Dissection",
-      "description": "",
-      "category": "Dissections & Anatomy",
-      "subcategory": "",
-      "file": "documents/Sheep Brain Dissection.docx",
-      "filename": "Sheep Brain Dissection.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-13",
-      "title": "The Magic of Two Eyes!",
-      "description": "",
-      "category": "Sensory Systems",
-      "subcategory": "",
-      "file": "documents/The Magic of Two Eyes!.docx",
-      "filename": "The Magic of Two Eyes!.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-14",
-      "title": "Stress and Health",
-      "description": "",
-      "category": "Cognitive & Behavior",
-      "subcategory": "",
-      "file": "documents/Stress and Health.docx",
-      "filename": "Stress and Health.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-15",
-      "title": "Semi-Permeable Membranes II",
-      "description": "",
-      "category": "Cellular & Genetics",
-      "subcategory": "",
-      "file": "documents/Semi-Permeable Membranes II.docx",
-      "filename": "Semi-Permeable Membranes II.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-16",
-      "title": "Reward Circuit (Dopamine)",
-      "description": "",
-      "category": "Cognitive & Behavior",
-      "subcategory": "",
-      "file": "documents/Reward Circuit (Dopamine).docx",
-      "filename": "Reward Circuit (Dopamine).docx",
-      "published": true
-    },
-    {
-      "id": "lesson-17",
       "title": "Emotions & The Brain",
       "description": "",
       "category": "Cognitive & Behavior",
@@ -169,33 +89,123 @@
       "published": true
     },
     {
-      "id": "lesson-18",
-      "title": "Stress & The Brain",
+      "id": "lesson-09",
+      "title": "Game Theory 1",
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/Stress & The Brain.docx",
-      "filename": "Stress & The Brain.docx",
+      "file": "documents/Game Theory 1.docx",
+      "filename": "Game Theory 1.docx",
       "published": true
     },
     {
-      "id": "lesson-19",
-      "title": "The Neuroscience of Sleep",
+      "id": "lesson-10",
+      "title": "Game Theory II",
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/The Neuroscience of Sleep.docx",
-      "filename": "The Neuroscience of Sleep.docx",
+      "file": "documents/Game Theory II.docx",
+      "filename": "Game Theory II.docx",
       "published": true
     },
     {
-      "id": "lesson-20",
+      "id": "lesson-11",
       "title": "Genetics I",
       "description": "",
       "category": "Cellular & Genetics",
       "subcategory": "",
       "file": "documents/Genetics I.docx",
       "filename": "Genetics I.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-12",
+      "title": "Genetics II",
+      "description": "",
+      "category": "Cellular & Genetics",
+      "subcategory": "",
+      "file": "documents/Genetics II.docx",
+      "filename": "Genetics II.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-13",
+      "title": "Hearing and Music",
+      "description": "",
+      "category": "Sensory Systems",
+      "subcategory": "",
+      "file": "documents/Hearing and Music.docx",
+      "filename": "Hearing and Music.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-14",
+      "title": "Linguistics",
+      "description": "",
+      "category": "Cognitive & Behavior",
+      "subcategory": "",
+      "file": "documents/Linguistics.docx",
+      "filename": "Linguistics.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-15",
+      "title": "Memory 2",
+      "description": "",
+      "category": "Cognitive & Behavior",
+      "subcategory": "",
+      "file": "documents/Memory 2.docx",
+      "filename": "Memory 2.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-16",
+      "title": "Memory I",
+      "description": "",
+      "category": "Cognitive & Behavior",
+      "subcategory": "",
+      "file": "documents/Memory I.docx",
+      "filename": "Memory I.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-17",
+      "title": "Motor Experience",
+      "description": "",
+      "category": "Cognitive & Behavior",
+      "subcategory": "",
+      "file": "documents/Motor Experience.docx",
+      "filename": "Motor Experience.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-18",
+      "title": "Multitask Mayhem",
+      "description": "",
+      "category": "Cognitive & Behavior",
+      "subcategory": "",
+      "file": "documents/Multitask Mayhem.docx",
+      "filename": "Multitask Mayhem.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-19",
+      "title": "Pain",
+      "description": "",
+      "category": "Sensory Systems",
+      "subcategory": "",
+      "file": "documents/Pain.docx",
+      "filename": "Pain.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-20",
+      "title": "Philosophy of Mind",
+      "description": "",
+      "category": "Cognitive & Behavior",
+      "subcategory": "",
+      "file": "documents/Philosophy of Mind.docx",
+      "filename": "Philosophy of Mind.docx",
       "published": true
     },
     {
@@ -210,16 +220,6 @@
     },
     {
       "id": "lesson-22",
-      "title": "Visual Illusions 2",
-      "description": "",
-      "category": "Sensory Systems",
-      "subcategory": "",
-      "file": "documents/Visual Illusions 2.docx",
-      "filename": "Visual Illusions 2.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-23",
       "title": "Programming II",
       "description": "",
       "category": "Computing & Engineering",
@@ -229,118 +229,58 @@
       "published": true
     },
     {
+      "id": "lesson-23",
+      "title": "Proprioception and Balance",
+      "description": "",
+      "category": "Sensory Systems",
+      "subcategory": "",
+      "file": "documents/Proprioception and Balance.docx",
+      "filename": "Proprioception and Balance.docx",
+      "published": true
+    },
+    {
       "id": "lesson-24",
-      "title": "Memory 2",
+      "title": "Reaction Time and Brain Processing",
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/Memory 2.docx",
-      "filename": "Memory 2.docx",
+      "file": "documents/Reaction Time and Brain Processing.docx",
+      "filename": "Reaction Time and Brain Processing.docx",
       "published": true
     },
     {
       "id": "lesson-25",
-      "title": "Multitask Mayhem",
+      "title": "Recognizing Word Patterns",
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/Multitask Mayhem.docx",
-      "filename": "Multitask Mayhem.docx",
+      "file": "documents/Recognizing Word Patterns.docx",
+      "filename": "Recognizing Word Patterns.docx",
       "published": true
     },
     {
       "id": "lesson-26",
-      "title": "Hearing and Music",
-      "description": "",
-      "category": "Sensory Systems",
-      "subcategory": "",
-      "file": "documents/Hearing and Music.docx",
-      "filename": "Hearing and Music.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-27",
-      "title": "Taste Sensation",
-      "description": "",
-      "category": "Sensory Systems",
-      "subcategory": "",
-      "file": "documents/Taste Sensation.docx",
-      "filename": "Taste Sensation.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-30",
       "title": "Reflexes & Reaction Time",
       "description": "",
-      "category": "Computing & Engineering",
+      "category": "Cognitive & Behavior",
       "subcategory": "",
       "file": "documents/Reflexes & Reaction Time.docx",
       "filename": "Reflexes & Reaction Time.docx",
       "published": true
     },
     {
-      "id": "lesson-31",
-      "title": "Cow Eye Dissection",
-      "description": "",
-      "category": "Sensory Systems",
-      "subcategory": "",
-      "file": "documents/Cow Eye Dissection.docx",
-      "filename": "Cow Eye Dissection.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-32",
-      "title": "Backyard Brains (Input)",
-      "description": "",
-      "category": "Computing & Engineering",
-      "subcategory": "",
-      "file": "documents/Backyard Brains (Input).docx",
-      "filename": "Backyard Brains (Input).docx",
-      "published": true
-    },
-    {
-      "id": "lesson-33",
-      "title": "Circuits II",
-      "description": "",
-      "category": "Computing & Engineering",
-      "subcategory": "",
-      "file": "documents/Circuits II.docx",
-      "filename": "Circuits II.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-34",
-      "title": "Attention",
+      "id": "lesson-27",
+      "title": "Reward Circuit (Dopamine)",
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/Attention.docx",
-      "filename": "Attention.docx",
+      "file": "documents/Reward Circuit (Dopamine).docx",
+      "filename": "Reward Circuit (Dopamine).docx",
       "published": true
     },
     {
-      "id": "lesson-35",
-      "title": "Game Theory 1",
-      "description": "",
-      "category": "Cognitive & Behavior",
-      "subcategory": "",
-      "file": "documents/Game Theory 1.docx",
-      "filename": "Game Theory 1.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-36",
-      "title": "The Neuroscience of Music",
-      "description": "",
-      "category": "Sensory Systems",
-      "subcategory": "",
-      "file": "documents/The Neuroscience of Music.docx",
-      "filename": "The Neuroscience of Music.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-37",
-      "title": "Semi-Permeable Membranes I",
+      "id": "lesson-28",
+      "title": "Semi Permeable Membranes I",
       "description": "",
       "category": "Cellular & Genetics",
       "subcategory": "",
@@ -349,7 +289,27 @@
       "published": true
     },
     {
-      "id": "lesson-38",
+      "id": "lesson-29",
+      "title": "Semi Permeable Membranes II",
+      "description": "",
+      "category": "Cellular & Genetics",
+      "subcategory": "",
+      "file": "documents/Semi-Permeable Membranes II.docx",
+      "filename": "Semi-Permeable Membranes II.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-30",
+      "title": "Sheep Brain Dissection",
+      "description": "",
+      "category": "Dissections & Anatomy",
+      "subcategory": "",
+      "file": "documents/Sheep Brain Dissection.docx",
+      "filename": "Sheep Brain Dissection.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-31",
       "title": "Smell",
       "description": "",
       "category": "Sensory Systems",
@@ -359,23 +319,93 @@
       "published": true
     },
     {
-      "id": "lesson-39",
-      "title": "Linguistics",
+      "id": "lesson-32",
+      "title": "Somatosensation",
+      "description": "",
+      "category": "Sensory Systems",
+      "subcategory": "",
+      "file": "documents/Somatosensation.docx",
+      "filename": "Somatosensation.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-33",
+      "title": "Squid Dissection",
+      "description": "",
+      "category": "Dissections & Anatomy",
+      "subcategory": "",
+      "file": "documents/Squid Dissection.docx",
+      "filename": "Squid Dissection.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-34",
+      "title": "Stress & The Brain",
       "description": "",
       "category": "Cognitive & Behavior",
       "subcategory": "",
-      "file": "documents/Linguistics.docx",
-      "filename": "Linguistics.docx",
+      "file": "documents/Stress & The Brain.docx",
+      "filename": "Stress & The Brain.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-35",
+      "title": "Stress and Health",
+      "description": "",
+      "category": "Cognitive & Behavior",
+      "subcategory": "",
+      "file": "documents/Stress and Health.docx",
+      "filename": "Stress and Health.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-36",
+      "title": "Taste Sensation",
+      "description": "",
+      "category": "Sensory Systems",
+      "subcategory": "",
+      "file": "documents/Taste Sensation.docx",
+      "filename": "Taste Sensation.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-37",
+      "title": "The Magic of Two Eyes!",
+      "description": "",
+      "category": "Sensory Systems",
+      "subcategory": "",
+      "file": "documents/The Magic of Two Eyes!.docx",
+      "filename": "The Magic of Two Eyes!.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-38",
+      "title": "The Neuroscience of Music",
+      "description": "",
+      "category": "Cognitive & Behavior",
+      "subcategory": "",
+      "file": "documents/The Neuroscience of Music.docx",
+      "filename": "The Neuroscience of Music.docx",
+      "published": true
+    },
+    {
+      "id": "lesson-39",
+      "title": "The Neuroscience of Sleep",
+      "description": "",
+      "category": "Cellular & Genetics",
+      "subcategory": "",
+      "file": "documents/The Neuroscience of Sleep.docx",
+      "filename": "The Neuroscience of Sleep.docx",
       "published": true
     },
     {
       "id": "lesson-40",
-      "title": "Philosophy of Mind",
+      "title": "Visual Illusions 2",
       "description": "",
-      "category": "Cognitive & Behavior",
+      "category": "Sensory Systems",
       "subcategory": "",
-      "file": "documents/Philosophy of Mind.docx",
-      "filename": "Philosophy of Mind.docx",
+      "file": "documents/Visual Illusions 2.docx",
+      "filename": "Visual Illusions 2.docx",
       "published": true
     },
     {
@@ -390,36 +420,6 @@
     },
     {
       "id": "lesson-42",
-      "title": "Backyard Brains (Output)",
-      "description": "",
-      "category": "Computing & Engineering",
-      "subcategory": "",
-      "file": "documents/Backyard Brains (Output).docx",
-      "filename": "Backyard Brains (Output).docx",
-      "published": true
-    },
-    {
-      "id": "lesson-43",
-      "title": "Genetics II",
-      "description": "",
-      "category": "Cellular & Genetics",
-      "subcategory": "",
-      "file": "documents/Genetics II.docx",
-      "filename": "Genetics II.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-44",
-      "title": "Circuits I",
-      "description": "",
-      "category": "Computing & Engineering",
-      "subcategory": "",
-      "file": "documents/Circuits I.docx",
-      "filename": "Circuits I.docx",
-      "published": true
-    },
-    {
-      "id": "lesson-45",
       "title": "Visual Perception Disorders",
       "description": "",
       "category": "Sensory Systems",
